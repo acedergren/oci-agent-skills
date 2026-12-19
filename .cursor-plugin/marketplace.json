@@ -1,0 +1,24 @@
+{
+  "name": "oci-agent-skills",
+  "owner": {
+    "name": "acedergren"
+  },
+  "plugins": [
+    {
+      "name": "oci-ci-devops",
+      "source": "./plugins/oci-ci-devops",
+      "description": "Oracle Cloud Infrastructure MCP servers and skills curated for CI/CD, self-hosted runners, networking, IAM, containers, observability, Terraform landing zones, and FinOps.",
+      "keywords": [
+        "oci",
+        "oracle-cloud",
+        "ci-cd",
+        "devops",
+        "terraform",
+        "oke",
+        "finops",
+        "mcp"
+      ],
+      "category": "devops"
+    }
+  ]
+}
