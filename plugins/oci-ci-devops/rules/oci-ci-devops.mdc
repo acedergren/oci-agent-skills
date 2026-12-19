@@ -1,0 +1,17 @@
+---
+description: Operational guardrails for OCI CI/CD, self-hosted runner, and DevOps infrastructure work using the oci-ci-devops plugin.
+alwaysApply: false
+globs:
+  - "**/*.tf"
+  - "**/*.tfvars"
+  - ".github/workflows/**"
+  - "**/oci/**"
+---
+
+# OCI CI & DevOps Operational Rules
+
+1. **Read before write:** Always inspect current state first using read-only OCI MCP tools (`oci-resource-search`, `oci-compute`, `oci-networking`, `oci-identity`, `oci-limits`, `oci-monitoring`, `oci-logging`) before proposing mutations.
+2. **Compartment & region discipline:** Scope all queries and changes to the target compartment and region (for example compartment `<compartment>`, region `eu-frankfurt-1`). Never run broad tenancy-wide mutations.
+3. **Hard limits require explicit approval:** Stop and ask for explicit user approval before running `terraform apply`, modifying IAM policies/keys/dynamic groups, changing Security Zones, creating new runner images, or deleting production/shared OCI resources.
+4. **Quota & cost awareness:** Before scaling self-hosted runners or changing compute shapes, check headroom with `oci-limits` and estimate cost impact with `oci-pricing` and `oci-usage`.
+5. **Secret hygiene:** Rely on standard OCI auth (`~/.oci/config`, `OCI_CONFIG_PROFILE`, instance/resource principals). Never print, echo, commit, or hardcode private keys, API keys, tenancy OCIDs, or tokens in files, PRs, or logs.

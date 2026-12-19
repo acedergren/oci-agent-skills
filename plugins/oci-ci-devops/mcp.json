@@ -1,0 +1,123 @@
+{
+  "mcpServers": {
+    "oci-api": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-api-mcp-server"
+      ]
+    },
+    "oci-cloud": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-cloud-mcp-server"
+      ]
+    },
+    "oci-compute": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-compute-mcp-server"
+      ]
+    },
+    "oci-compute-instance-agent": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-compute-instance-agent-mcp-server"
+      ]
+    },
+    "oci-networking": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-networking-mcp-server"
+      ]
+    },
+    "oci-load-balancer": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-load-balancer-mcp-server"
+      ]
+    },
+    "oci-network-load-balancer": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-network-load-balancer-mcp-server"
+      ]
+    },
+    "oci-identity": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-identity-mcp-server"
+      ]
+    },
+    "oci-object-storage": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-object-storage-mcp-server"
+      ]
+    },
+    "oci-registry": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-registry-mcp-server"
+      ]
+    },
+    "oci-monitoring": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-monitoring-mcp-server"
+      ]
+    },
+    "oci-logging": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-logging-mcp-server"
+      ]
+    },
+    "oci-resource-search": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-resource-search-mcp-server"
+      ]
+    },
+    "oci-limits": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-limits-mcp-server"
+      ]
+    },
+    "oci-cloud-guard": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-cloud-guard-mcp-server"
+      ]
+    },
+    "oci-usage": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-usage-mcp-server"
+      ]
+    },
+    "oci-pricing": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "oracle.oci-pricing-mcp-server"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "oci-ci-devops",
+  "displayName": "OCI CI & DevOps",
+  "version": "1.0.0",
+  "description": "Oracle Cloud Infrastructure MCP servers and skills curated for CI/CD, self-hosted runners, networking, IAM, containers, observability, Terraform landing zones, and FinOps.",
+  "author": {
+    "name": "Alexander Cedergren"
+  },
+  "license": "UPL-1.0",
+  "keywords": [
+    "oci",
+    "oracle-cloud",
+    "ci-cd",
+    "devops",
+    "terraform",
+    "oke",
+    "finops",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "repository": "https://github.com/acedergren/oci-agent-skills"
+}
